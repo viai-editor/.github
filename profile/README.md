@@ -8,8 +8,9 @@ ViAI (pronounced "vee-eye") is a fork of [Vim](https://github.com/vim/vim),
 being developed by Hirohito Higashi (h-east), a former Vim maintainer, making
 full use of AI assistance.
 
-* The main aim of ViAI is that [lsp.vim](https://github.com/h-east/lsp.vim)
-  and [vim9ls](https://github.com/h-east/vim9ls) work well.
+* ViAI **comes with** [lsp.vim](https://github.com/h-east/lsp.vim) and
+  [vim9ls](https://github.com/h-east/vim9ls), and its main aim is that they
+  work well.
 * ViAI is the only editor that can show the errors that Vim gives when
   sourcing a Vim9 script as diagnostics, without running the script.
 * Your Vim configuration and plugins work in ViAI as they are.
