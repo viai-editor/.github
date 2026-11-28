@@ -11,8 +11,7 @@ ViAI has no generative AI built in.  What it offers is checking a Vim9
 script for errors before running it.
 
 * ViAI **comes with** [lsp.vim](https://github.com/h-east/lsp.vim) and
-  [vim9ls](https://github.com/h-east/vim9ls), and its main aim is that they
-  work well.
+  [vim9ls](https://github.com/h-east/vim9ls), and keeps them working well.
 * ViAI is the only editor that can show the errors that Vim gives when
   sourcing a Vim9 script as diagnostics, without running the script.
 * Your Vim configuration and plugins work in ViAI as they are, except for
