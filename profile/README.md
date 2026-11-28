@@ -32,7 +32,7 @@ script for errors before the script runs.
 ## Repositories
 
 * [viai](https://github.com/viai-editor/viai): the source code of ViAI
-* [viai.mcp](https://github.com/viai-editor/viai.mcp): a Model Context
+* [mcp.viai](https://github.com/viai-editor/mcp.viai): a Model Context
   Protocol server for ViAI help and Vim script, run by ViAI itself
 * [viai-win32-installer](https://github.com/viai-editor/viai-win32-installer):
   the installer of ViAI for MS-Windows
