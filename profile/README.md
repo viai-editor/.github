@@ -29,17 +29,17 @@ for errors before the script runs.
 
 ## Repositories
 
-* [viai](https://github.com/viai-editor/viai): the source code of ViAI
-* [mcp.viai](https://github.com/viai-editor/mcp.viai): a Model Context
+* [viai](https://github.com/viai-editor/viai): Source code of ViAI
+* [mcp.viai](https://github.com/viai-editor/mcp.viai): Model Context
   Protocol server for ViAI help and Vim script, run by ViAI itself
 * [viai-win32-installer](https://github.com/viai-editor/viai-win32-installer):
-  the installer of ViAI for MS-Windows
-* [viai-doc-en](https://github.com/viai-editor/viai-doc-en): the HTML version
-  of the ViAI help
-* [viai-doc-ja](https://github.com/viai-editor/viai-doc-ja): the Japanese
+  Installer of ViAI for MS-Windows
+* [viai-doc-en](https://github.com/viai-editor/viai-doc-en): HTML version of
+  the ViAI help
+* [viai-doc-ja](https://github.com/viai-editor/viai-doc-ja): Japanese
   translation of the ViAI help, as help files and as HTML
 * [viai-doc-ja-working](https://github.com/viai-editor/viai-doc-ja-working):
-  the working repository for translating the ViAI help into Japanese
+  Working repository for translating the ViAI help into Japanese
 
 Bug reports and feature requests are welcome in the
 [issues of viai](https://github.com/viai-editor/viai/issues).
