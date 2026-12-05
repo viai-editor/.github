@@ -42,6 +42,6 @@ for errors before the script runs.
   Working repository for translating the ViAI help into Japanese
 
 Bug reports and feature requests are welcome in the
-[issues of viai](https://github.com/viai-editor/viai/issues).
+[issues of viai](https://github.com/viai-editor/viai/issues).\
 Mistakes in the Japanese translation can be reported in the
 [issues of viai-doc-ja-working](https://github.com/viai-editor/viai-doc-ja-working/issues).
