@@ -8,10 +8,14 @@ ViAI (pronounced "vee-eye") is a fork of [Vim](https://github.com/vim/vim).\
 It has no generative AI built in.  What it offers is checking a Vim9 script
 for errors before the script runs.
 
-* **Comes with** [lsp.vim](https://github.com/h-east/lsp.vim) and
-  [vim9ls](https://github.com/h-east/vim9ls), and keeps them working well.
+ViAI is Vim for people who write Vim9 script:
+
 * The only editor that can show the errors that Vim gives when sourcing a
-  Vim9 script as diagnostics, without running the script.
+  Vim9 script as diagnostics, without running the script.  See the
+  [example](https://github.com/viai-editor/viai#what-is-viai).
+* **Comes with** [lsp.vim](https://github.com/h-east/lsp.vim) and
+  [vim9ls](https://github.com/h-east/vim9ls), which use this to mark the
+  errors while you edit, and keeps them working well.
 * Your Vim configuration and plugins work as they are, except for those
   that use a language interface other than Python 3.
 
